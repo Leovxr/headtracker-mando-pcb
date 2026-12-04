@@ -1,0 +1,221 @@
+(footprint "Modulo_TP4056"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Módulo cargador TP4056 USB-C con protección, aprox. 26 x 17,3 mm. Posición de pads aproximada, verificar con módulo real")
+	(tags "TP4056 cargador LiPo USB-C modulo")
+	(property "Reference" "REF**"
+		(at -3 -2.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e0f702c8-6c4d-4718-9bc7-76c539f5939f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Modulo_TP4056"
+		(at 12.375 7.15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "47f95516-a06f-4e2b-ade3-c2347281ca7d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "03647852-6867-4e4f-afe6-e65661d1ec6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1733721a-2660-496a-8651-ef3c17d9558b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start 0 0)
+		(end 26 17.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "48e57792-d859-468c-bdab-490894155021")
+	)
+	(fp_rect
+		(start -1.5 -0.25)
+		(end 26.25 17.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "153aa536-5252-4da3-9767-c8f7ac175a8e")
+	)
+	(fp_text user "IN+"
+		(at 7 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "15e3a8f1-6a55-4661-b63b-13ec0fc5b9fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "IN-"
+		(at 7 15.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4bcec3be-d8b5-4f8e-851a-6c20db2756f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "OUT+"
+		(at 20.5 2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0c64c231-a0dd-4775-8cef-202bb02950b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "B+"
+		(at 20.5 5.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "78295425-71f9-447d-92be-87bee6416d95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "B-"
+		(at 20.5 11.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6bffa1bd-310e-477c-a2e8-d6c0c2596c99")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "OUT-"
+		(at 20.5 15.1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "56d59d9c-940f-42c7-89b6-1ef2080d0565")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 12.375 8.65 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "276e68e8-f872-400b-904f-41e9651b7bb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 3.8 1.5)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "975f60ba-5985-4f1e-bd22-f1173896dfdd")
+	)
+	(pad "2" thru_hole circle
+		(at 3.8 15.6)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "09cad6c2-3a2c-40da-8a95-33d7db8598d3")
+	)
+	(pad "3" thru_hole circle
+		(at 23.6 5.5)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "30c29e79-0f67-491b-8896-2e6c289b049b")
+	)
+	(pad "4" thru_hole circle
+		(at 23.6 11.6)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "3ddd7967-068b-415d-9dfe-354b9a9c6b67")
+	)
+	(pad "5" thru_hole circle
+		(at 23.6 2)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "19abc195-e660-43ac-bce2-60dc7330c5cb")
+	)
+	(pad "6" thru_hole circle
+		(at 23.6 15.1)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "f483fe12-7cb0-485b-9af3-2ac72eaa8da5")
+	)
+	(embedded_fonts no)
+)
